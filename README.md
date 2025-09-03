@@ -21,10 +21,10 @@ I’m a passionate learner in **Data Analytics**, focused on making sense of num
 
 
 ## 🔧 Super Powers I Own  
-- 🔹 Excel  
-- 🔹 SQL  
-- 🔹 Power BI  
-- 🔹 Python (Beginner)  
+ 🔹 Excel  
+ 🔹 SQL  
+ 🔹 Power BI  
+ 🔹 Python (Beginner)  
 
 ---
 
